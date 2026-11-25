@@ -1,0 +1,16 @@
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\bin\Debug\net10.0\program000b-generator.exe
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\bin\Debug\net10.0\program000b-generator.deps.json
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\bin\Debug\net10.0\program000b-generator.runtimeconfig.json
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\bin\Debug\net10.0\program000b-generator.dll
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\bin\Debug\net10.0\program000b-generator.pdb
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\program000b-generator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\program000b-generator.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\program000b-generator.AssemblyInfo.cs
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\program000b-generator.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\program000b-generator.sourcelink.json
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\program000b-generator.dll
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\refint\program000b-generator.dll
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\program000b-generator.pdb
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\program000b-generator.genruntimeconfig.cache
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\ref\program000b-generator.dll
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program000b-generator\program000b-generator\obj\Debug\net10.0\program0.BF8F8DFC.Up2Date
