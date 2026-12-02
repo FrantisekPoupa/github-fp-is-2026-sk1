@@ -1,0 +1,16 @@
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\bin\Debug\net10.0\program005a-max-min.exe
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\bin\Debug\net10.0\program005a-max-min.deps.json
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\bin\Debug\net10.0\program005a-max-min.runtimeconfig.json
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\bin\Debug\net10.0\program005a-max-min.dll
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\bin\Debug\net10.0\program005a-max-min.pdb
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\program005a-max-min.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\program005a-max-min.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\program005a-max-min.AssemblyInfo.cs
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\program005a-max-min.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\program005a-max-min.sourcelink.json
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\program005a-max-min.dll
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\refint\program005a-max-min.dll
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\program005a-max-min.pdb
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\program005a-max-min.genruntimeconfig.cache
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\ref\program005a-max-min.dll
+C:\Users\Admin\Documents\GitHub\github-fp-is-2026-sk1\IS_programy\program005a-max-min\program005a-max-min\obj\Debug\net10.0\program0.1CA3AB9B.Up2Date
