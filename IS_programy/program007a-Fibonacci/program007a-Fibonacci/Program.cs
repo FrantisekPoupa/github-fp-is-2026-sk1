@@ -23,17 +23,14 @@ while (again.ToLower() == "a")
         Console.Write($"Neplatný vstup. Horní mez musí být větší nebo rovna dolní mezi ({minBound}). Zadejte znovu: ");
     }
 
-    // 2. Inicializace pole a generátoru pseudonáhodných čísel
     int[] numbers = new int[count];
     Random random = new Random();
 
-    // Proměnné pro statistiky
     int positive = 0, negative = 0, zeros = 0;
     int even = 0, odd = 0;
 
     Console.WriteLine("\n--- Vygenerovaná čísla ---");
 
-    // 3. Generování čísel, uložení do pole a výpis
     for (int i = 0; i < count; i++)
     {
         numbers[i] = random.Next(minBound, maxBound + 1);
@@ -63,7 +60,6 @@ while (again.ToLower() == "a")
         }
     }
 
-    // 4. Hledání maxima, minima a jejich prvních pozic (počítáno od 1 jako v ukázce)
     int maxVal = numbers[0];
     int firstMaxPos = 1;
     int minVal = numbers[0];
@@ -95,6 +91,8 @@ while (again.ToLower() == "a")
     Console.WriteLine($"Minimum: {minVal}");
     Console.WriteLine($"Pozice prvního minima: {firstMinPos}");
 
+    Console.Write($"\nMaximum ({maxVal}) ve dvojkové soustavě: ");
+
     if (maxVal < 0)
     {
         Console.WriteLine("Záporné číslo se tímto postupem nepřevádí.");
@@ -119,6 +117,39 @@ while (again.ToLower() == "a")
         for (int i = bitCount - 1; i >= 0; i--)
         {
             Console.Write(bits[i]);
+        }
+        Console.WriteLine();
+    }
+
+    Console.WriteLine($"\n--- Fibonacciho posloupnost (počet členů: {maxVal}) ---");
+
+    if (maxVal <= 0)
+    {
+        Console.WriteLine("Pro nekladný počet nelze Fibonacciho posloupnost vygenerovat.");
+    }
+    else if (maxVal == 1)
+    {
+        Console.WriteLine("0");
+    }
+    else
+    {
+        int limit = maxVal;
+        if (limit > 94)
+        {
+            Console.WriteLine("Výpis je omezen na prvních 94 členů");
+            limit = 94;
+        }
+
+        ulong a = 0;
+        ulong b = 1;
+        Console.Write($"{a}, {b}");
+
+        for (int i = 2; i < limit; i++)
+        {
+            ulong next = a + b;
+            Console.Write($", {next}");
+            a = b;
+            b = next;
         }
         Console.WriteLine();
     }

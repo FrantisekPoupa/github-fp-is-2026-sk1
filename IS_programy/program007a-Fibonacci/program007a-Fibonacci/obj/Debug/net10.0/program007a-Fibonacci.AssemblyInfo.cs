@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("program007a-Fibonacci")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b63f9bdc417ab74d5173397bb8a4eff5d2278596")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+766ab65c3ac3adbc6aa641fea8e72bab9f7a6258")]
 [assembly: System.Reflection.AssemblyProductAttribute("program007a-Fibonacci")]
 [assembly: System.Reflection.AssemblyTitleAttribute("program007a-Fibonacci")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
